@@ -1,0 +1,9 @@
+azure-operations-and-troubleshooting/
+├── README.md
+├── docs/
+│   ├── vm-connectivity-issue.md
+│   ├── performance-troubleshooting.md
+│   └── network-diagnostics.md
+├── scripts/
+│   └── diagnostics.ps1
+├── screenshots/
